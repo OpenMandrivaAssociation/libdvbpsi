@@ -5,10 +5,10 @@
 Summary:	A library for decoding and generating MPEG 2 and DVB PSI sections
 Name:		libdvbpsi
 Version:	1.3.3
-Release:	2
+Release:	3
 License:	GPLv2+
 Group:		System/Libraries
-Url:		https://www.videolan.org/libdvbpsi/
+Url:		https://www.videolan.org/developers/libdvbpsi.html
 Source0:	http://www.videolan.org/pub/videolan/libdvbpsi/%{version}/%{name}-%{version}.tar.bz2
 
 BuildRequires:	autoconf
